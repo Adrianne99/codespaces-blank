@@ -1,20 +1,21 @@
-package Day1;
-public class Toy {
-    String name;
-    int quantity;
-    double price;
+package Chapter1.Dec1;
 
-    void setPricePerPogs(double price) {
+public class Toy {
+    public String name;
+    public int quantity;
+    public double price;
+
+     public void setPricePerPogs(double price) {
         this.price = price;
     }
 
-    void buyMorePogs(int addedQuantity) {
+    public void buyMorePogs(int addedQuantity) {
         if (addedQuantity > 0) {
             this.quantity += addedQuantity;
         }
     }
 
-    int sellPogs(int removedQuantity) {
+    public int sellPogs(int removedQuantity) {
         if (removedQuantity > 0 && removedQuantity <= this.quantity) {
             this.quantity -= removedQuantity;
             return removedQuantity;
@@ -39,6 +40,3 @@ public class Toy {
     }
 }
 
-class Food {
-    
-}
