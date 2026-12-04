@@ -1,3 +1,4 @@
+package Day1;
 public class Toy {
     String name;
     int quantity;
