@@ -1,4 +1,5 @@
 package Chapter2.Dec7;
+
 import java.util.Scanner;
 
 public class NumToMonth {
@@ -8,66 +9,59 @@ public class NumToMonth {
 
         System.out.print("Enter the month number (1-12): ");
         int month = scanner.nextInt();
-        int Regulardays = 31;
-        int Leapdays = 28;
-        int Thirtydays = 30;
-        String monthName;
-        String monthDays = null;
 
         switch (month) {
             case 1:
-                monthName = "January";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: January");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 2:
-                monthName = "February";
-                monthDays = String.valueOf(Leapdays);
+                System.out.println("The name of the month is: February");
+                System.out.println("The number of days in the month is: 28");
                 break;
             case 3:
-                monthName = "March";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: March");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 4:
-                monthName = "April";
-                monthDays = String.valueOf(Thirtydays);
+                System.out.println("The name of the month is: April");
+                System.out.println("The number of days in the month is: 30");
                 break;
             case 5:
-                monthName = "May";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: May");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 6:
-                monthName = "June";
-                monthDays = String.valueOf(Thirtydays);
+                System.out.println("The name of the month is: June");
+                System.out.println("The number of days in the month is: 30");
                 break;
             case 7:
-                monthName = "July";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: July");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 8:
-                monthName = "August";
+                System.out.println("The name of the month is: August");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 9:
-                monthName = "September";
-                monthDays = String.valueOf(Thirtydays);
+                System.out.println("The name of the month is: September");
+                System.out.println("The number of days in the month is: 30");
                 break;
             case 10:
-                monthName = "October";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: October");
+                System.out.println("The number of days in the month is: 31");
                 break;
             case 11:
-                monthName = "November";
-                monthDays = String.valueOf(Thirtydays);
+                System.out.println("The name of the month is: November");
+                System.out.println("The number of days in the month is: 30");
                 break;
             case 12:
-                monthName = "December";
-                monthDays = String.valueOf(Regulardays);
+                System.out.println("The name of the month is: December");
+                System.out.println("The number of days in the month is: 31");
                 break;
             default:
-                monthName = "Invalid Month";
-                monthDays = "Invalid Days";
+                System.out.println("Invalid Month");
+                System.out.println("Invalid Days");
         }
-
-        System.out.println("The name of the month is: " + monthName);
-        System.out.println("The number of days in the month is: " + monthDays);
     }
 }
