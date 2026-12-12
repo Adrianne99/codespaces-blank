@@ -5,7 +5,9 @@ public class Task4 {
 
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter text: ");
-        String input = scanner.nextLine().toLowerCase(); // added .toLowerCase() to have more accurate result if no .toLowerCase() if i input Racecar the result is not a Palindrome.
+        String input = scanner.nextLine().toLowerCase(); // added .toLowerCase() to have more accurate result if no
+                                                         // .toLowerCase() because i input Racecar the result is not a
+                                                         // Palindrome.
         String reversedWord = new StringBuilder(input).reverse().toString();
 
         // System.out.println(reversedWord);
